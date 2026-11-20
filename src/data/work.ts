@@ -138,14 +138,14 @@ const NYUCHI_SOURCE: readonly Bilingual<Project, 'title' | 'description'>[] = [
   {
     title: 'Nyuchi StationKit',
     description:
-      'A solar weather and soil station for smallholder farms, from $25 for the basic kit (indicative price), with its readings feeding the open data commons',
+      'A solar weather and soil station for smallholder farms, with its readings feeding the open data commons',
     href: 'https://www.nyuchi.com/stationkit',
     mineral: 'terracotta',
     group: 'commons',
     zh: {
       title: 'Nyuchi StationKit',
       description:
-        '面向小农户的太阳能气象与土壤监测站，基础套件 25 美元起（参考价），读数汇入开放数据共享库',
+        '面向小农户的太阳能气象与土壤监测站（参考价），读数汇入开放数据共享库',
     },
   },
   {
@@ -443,7 +443,7 @@ const SYSTEMS_SOURCE: readonly Bilingual<
     system:
       "The Digital Toolkit sets one central, school-wide process for the tools staff use, in place of each department's own workarounds. Around it: a Knowledge Base that keeps how-tos and policy when staff move on, Educator Compass, an evaluation app that replaces paper review cycles, a live dashboard for programme sign-ups, and a robotics tournament app for judging engineering notebooks. Underneath them all, shared delivery pipelines, so every one of these ships the same way.",
     result:
-      'Each one replaced something done by hand, and each is built knowing what it plugs into, because I have worked every layer of the same school: application systems, infrastructure, privacy and governance, and now innovation.',
+      'The Toolkit gives staff a common process for adopting tools. Shared delivery pipelines carry that consistency into how the applications ship. My work across applications, infrastructure, privacy and governance informs how I connect those layers.',
     links: [
       { label: 'The repositories', href: 'https://github.com/sas-technology' },
     ],
@@ -455,7 +455,7 @@ const SYSTEMS_SOURCE: readonly Bilingual<
       system:
         '数字工具箱为全校教职员所用的工具确立了一套统一的中心流程，取代各部门各自为政的变通办法。围绕它的还有：一个知识库，让操作指引与政策在人员更替后依然留存；Educator Compass 评估应用，取代纸质评审流程；一块实时的项目报名看板；一个用于评审工程笔记本的机器人赛事应用；以及贯穿其下的共用交付流水线，让这些系统都以同样的方式上线。',
       result:
-        '每一个都取代了某件原本靠手工完成的事；每一个在建造时都清楚自己要接入什么——因为同一所学校的每一层我都做过：应用系统、基础设施、隐私与治理，以及如今的创新。',
+        '数字工具箱为教职员提供统一的工具采用流程，共用交付流水线让各应用以一致的方式上线。我在应用、基础设施、隐私与治理方面的经历，帮助我把这些环节连接起来。',
       links: [{ label: '代码库', href: 'https://github.com/sas-technology' }],
     },
   },
@@ -464,7 +464,7 @@ const SYSTEMS_SOURCE: readonly Bilingual<
     title: 'From weather station to farmer',
     people: 'Smallholder farmers, mine operators, and people on the road.',
     system:
-      'A solar weather and soil station (StationKit, from $25 for the basic kit), a console where the people hosting stations register them and watch their battery health, and Mukoko Weather, which turns forecasts into frost alerts and advice for the day.',
+      'A solar weather and soil station (StationKit), a console where the people hosting stations register them and watch their battery health, and Mukoko Weather, which turns forecasts into frost alerts and advice for the day.',
     result:
       'Forecasts for farming regions, mining areas, border posts and national parks across Zimbabwe and beyond, built to the same rules as every Nyuchi product: usable on a slow connection, readable outdoors.',
     links: [
@@ -477,7 +477,7 @@ const SYSTEMS_SOURCE: readonly Bilingual<
       title: '从气象站到农户',
       people: '小农户、矿场运营者，以及在路上的人。',
       system:
-        '一座太阳能气象与土壤监测站（StationKit，基础套件 25 美元起），一个供站点托管者登记设备、查看电池状况的控制台，以及 Mukoko Weather——把预报变成霜冻预警和当天的行动建议。',
+        '一座太阳能气象与土壤监测站（StationKit），一个供站点托管者登记设备、查看电池状况的控制台，以及 Mukoko Weather——把预报变成霜冻预警和当天的行动建议。',
       result:
         '为津巴布韦及更远处的农区、矿区、边境口岸与国家公园提供预报，并遵循每一款 Nyuchi 产品共同的规则：慢速网络下可用，户外阳光下可读。',
       links: [

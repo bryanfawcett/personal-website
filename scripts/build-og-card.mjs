@@ -12,17 +12,16 @@
  * scripts/fetch-fonts.py) or the card falls back to a system serif.
  */
 import sharp from 'sharp';
+import { PROFILE } from '../src/data/profile.ts';
 import { SHEET, INK, MARKS } from '../src/brand/tokens.ts';
 
 const W = 1200;
 const H = 630;
 const PLATE = 470;
 
-// The exact family names fontconfig reports for the vendored variable fonts —
-// `fc-list | grep -Ei 'cormorant|plex'`. "Cormorant Garamond" alone matches
-// nothing and silently falls back to a system sans.
-const SERIF = 'Cormorant Garamond Light';
-const MONO = 'IBM Plex Mono SemiBold';
+// Use the site’s Noto families when available to fontconfig.
+const SERIF = 'Noto Serif, Georgia, serif';
+const MONO = 'Noto Sans, sans-serif';
 
 const face = await sharp('src/assets/bryan-fawcett.png')
   .extract({ left: 105, top: 130, width: 620, height: 620 })
@@ -36,6 +35,8 @@ const seg = 34;
 const px = 80;
 const py = (H - PLATE) / 2;
 const tx = px + PLATE + 64;
+
+const [founder, platformBuilder, strategist] = PROFILE.tagline.split(' · ');
 
 const overlay = Buffer.from(`
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
@@ -51,21 +52,22 @@ const overlay = Buffer.from(`
     ${corner(px + PLATE + 7, py + PLATE + 7, -1, -1)}
   </g>
 
-  <text x="${tx}" y="${py + 176}" font-family="${SERIF}" font-size="76"
+  <text x="${tx}" y="${py + 176}" font-family="${SERIF}" font-size="53"
         font-weight="700" fill="${INK.base}">Bryan Fawcett</text>
-  <text x="${tx}" y="${py + 222}" font-family="${MONO}" font-size="20"
-        font-weight="600" letter-spacing="5.2" fill="${INK.base}"
-        fill-opacity="0.72">DIGITAL CRAFTSMAN</text>
+  <text x="${tx}" y="${py + 222}" font-family="${MONO}" font-size="22"
+        font-weight="600" letter-spacing="0.6" fill="${INK.base}"
+        fill-opacity="0.72">Technology Architect &amp; Systems Thinker</text>
+
+  <text x="${tx}" y="${py + 251}" font-family="${MONO}" font-size="22"
+        font-weight="600" fill="${INK.base}">${founder} · ${platformBuilder} · ${strategist}</text>
 
   <line x1="${tx}" y1="${py + 268}" x2="${W - 80}" y2="${py + 268}"
         stroke="${INK.base}" stroke-opacity="0.28" stroke-width="1"/>
 
   <text x="${tx}" y="${py + 320}" font-family="${SERIF}" font-size="35"
-        font-style="italic" fill="${INK.base}" fill-opacity="0.9">I craft dynamic ecosystems</text>
+        font-style="italic" fill="${INK.base}" fill-opacity="0.9">Rooted in Africa.</text>
   <text x="${tx}" y="${py + 364}" font-family="${SERIF}" font-size="35"
-        font-style="italic" fill="${INK.base}" fill-opacity="0.9">that unite and empower</text>
-  <text x="${tx}" y="${py + 408}" font-family="${SERIF}" font-size="35"
-        font-style="italic" fill="${INK.base}" fill-opacity="0.9">communities.</text>
+        font-style="italic" fill="${INK.base}" fill-opacity="0.9">Built for the world.</text>
 
   <text x="${tx}" y="${py + 462}" font-family="${MONO}" font-size="17"
         font-weight="600" letter-spacing="4" fill="${MARKS.pencil}">BRYANFAWCETT.COM</text>

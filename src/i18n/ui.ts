@@ -63,7 +63,7 @@ export const ui = {
 
     // --- footer ---
     'footer.label': 'Site footer',
-    'footer.tagline': 'Digital craftsman, builder of communities. Ndiri nekuti tiri — I am because we are.',
+    'footer.tagline': 'Rooted in Africa. Built for the world. Ndiri nekuti tiri — I am because we are.',
     'footer.site': 'Site',
     'footer.ecosystem': 'Ecosystem',
     'footer.connect': 'Connect',
@@ -78,13 +78,13 @@ export const ui = {
     'tb.rev': 'Rev',
 
     // --- home ---
-    'home.eyebrow': 'Builder of communities · Harare → Singapore · since 2012',
-    'home.solid': 'Digital',
-    'home.drafted': 'Craftsman',
-    'home.sub':
-      'I design for how people, data, tools and constraints connect, not single features. Through The Bundu Foundation and Nyuchi Africa, I research and build for informal and formal markets, for organisations whose people work offline, outdoors and in more than one language.',
-    'home.cta_primary': 'Book a scoping call',
-    'home.cta_secondary': 'See the systems',
+    'home.solid': 'Bryan',
+    'home.drafted': 'Fawcett',
+    'home.intro':
+      'I architect interconnected technology ecosystems that empower communities, strengthen organisations and create sustainable opportunities for innovation.',
+    'home.about': 'At Singapore American School, my work spans applications, infrastructure, privacy, governance and innovation. At Nyuchi Africa, I build platforms for African and emerging markets. Through the Bundu Foundation, I connect research on infrastructure gaps to practical standards for the teams building those platforms.',
+    'home.cta_primary': 'See the systems',
+    'home.cta_secondary': 'Get in touch',
     'home.note': 'measure twice,\nship once',
     'home.dimension': 'Drawn to scale',
 
@@ -105,9 +105,9 @@ export const ui = {
     'home.systems_system': 'The system',
     'home.systems_result': 'What changed',
 
-    'home.steps_eyebrow': 'Sheet 03 · How a job runs',
+    'home.steps_eyebrow': 'Sheet 03 · How Nyuchi works',
     'home.steps_note': 'the same four steps, every time',
-    'home.steps_heading': 'How a job runs',
+    'home.steps_heading': 'How Nyuchi works',
     'home.steps_fig': 'Step',
 
     'home.quote_fig': 'Message from the bench',
@@ -126,12 +126,12 @@ export const ui = {
     'home.bigger_all': 'All projects',
     'home.bigger_bundu': 'bundu.org',
 
-    'home.connect_fig': 'Fig. 05 — Commission',
-    'home.connect_stamp': 'Now booking',
-    'home.connect_heading': 'Bring the drawing',
+    'home.connect_fig': 'Fig. 05 — Contact',
+    'home.connect_heading': 'Work with me',
     'home.connect_lede':
-      'If your people work offline, outdoors or in more than one language, start with a free 30-minute call. You will leave with a clearer picture of the system, whether or not you hire us.',
-    'home.connect_cta': 'Book a scoping call',
+      'Get in touch about enterprise technology leadership, architecture or research partnerships. If you have a product or platform to build, book a call to explore the scope with Nyuchi Africa.',
+    'home.connect_enterprise': 'Email me about collaboration',
+    'home.connect_cta': 'Scope a project with Nyuchi',
 
     // --- contact card ---
     'card.fig': 'Fig. 00 — The draughtsman',
@@ -139,10 +139,10 @@ export const ui = {
     'card.download': 'Download .vcf',
 
     // --- experience ---
-    'exp.eyebrow': 'Sheet 02 · At the bench',
+    'exp.eyebrow': 'Technology Architect & Innovation Leader',
     'exp.title': 'Experience',
     'exp.lede':
-      'Over ten years in education technology, systems architecture, and digital product development across Africa and Asia.',
+      'At Singapore American School, I’ve worked across applications, infrastructure, privacy and governance, and technology innovation. That range shapes how I approach architecture. When a school rolls out a tool, I consider how it fits existing workflows, how staff access it, what happens to its data, and who will maintain it.',
     'exp.note': 'every joint, dated',
     'exp.roles_heading': 'Work history',
     'exp.credentials_eyebrow': 'Schedule B · Credentials',
@@ -171,7 +171,7 @@ export const ui = {
     'origins.why_eyebrow': 'Why this exists',
     'origins.why_heading': 'The lens I bring',
     'origins.why_p1':
-      'I work in technology at an international school. Most of my colleagues know me as the person who fixes things, rolls out systems, and lately introduces AI tools. That is a fair description of the job. It is not a complete description of the lens I bring to it.',
+      'Growing up in Zimbabwe taught me to notice what a system assumes about the people using it. An unreliable connection, a shared phone or a language missing from the interface can decide who gets to use a service. Those conditions shape the architecture from the start. That’s what systems thinking means in my work.',
     'origins.why_p2_before':
       'I am from Zimbabwe — for a long stretch, the only person on my team who is a citizen of a country outside the first world. Growing up there in the nineties and two-thousands taught me something that has never left me: ',
     'origins.why_p2_em':
@@ -314,12 +314,12 @@ export const ui = {
       ', every segment names itself on hover, and this page is the text alternative.',
 
     // --- book ---
-    'book.eyebrow': 'Sheet 06 · Commission',
+    'book.eyebrow': 'Sheet 06 · Conversations',
     'book.title': 'Book a call',
     'book.description':
-      'Book a call with Bryan Fawcett to scope a build with Nyuchi Africa, or to talk about EdTech, systems architecture, and building for African communities.',
+      'Book a call with Bryan Fawcett about enterprise architecture, innovation leadership, research partnerships or a project with Nyuchi Africa.',
     'book.lede':
-      'Bring the drawing, however rough. We will work out who it is for, what it runs on and where it breaks, then whether Nyuchi is the right team to build it.',
+      'Let’s talk about the system you’re building, the strategy you’re developing, or a research question we can explore together. For a Nyuchi project, bring an early sketch and we’ll work through who it serves and the conditions it needs to work in.',
     'book.note': 'bring the drawing',
     'book.topics_eyebrow': 'What to expect',
     'book.topics_heading': 'Worth talking about',
@@ -383,7 +383,7 @@ export const ui = {
 
     // --- footer ---
     'footer.label': '网站页脚',
-    'footer.tagline': '数字工匠，社区的建造者。Ndiri nekuti tiri——我在，因为我们在。',
+    'footer.tagline': '扎根非洲，面向世界。Ndiri nekuti tiri——我在，因为我们在。',
     'footer.site': '本站',
     'footer.ecosystem': '生态',
     'footer.connect': '联系',
@@ -398,13 +398,13 @@ export const ui = {
     'tb.rev': '版次',
 
     // --- home ---
-    'home.eyebrow': '社区的建造者 · 哈拉雷 → 新加坡 · 自 2012 年起',
-    'home.solid': '数字',
-    'home.drafted': '工匠',
-    'home.sub':
-      '我设计的不是单个功能，而是人、数据、工具与约束之间如何相连。通过 The Bundu Foundation 与 Nyuchi Africa，我为非正规与正规市场做研究、做建造，服务那些在离线、户外、多语言环境中工作的机构。',
-    'home.cta_primary': '预约需求梳理通话',
-    'home.cta_secondary': '看看这些系统',
+    'home.solid': 'Bryan',
+    'home.drafted': 'Fawcett',
+    'home.intro':
+      '我构建相互联结的技术生态系统，助力社区发展，增强组织能力，并为创新创造可持续的机会。',
+    'home.about': '在新加坡美国学校，我的工作涵盖应用、基础设施、隐私、治理与创新。在 Nyuchi Africa，我为非洲和新兴市场构建数字平台。通过 Bundu Foundation，我将对基础设施缺口的研究转化为平台团队可采用的标准。',
+    'home.cta_primary': '查看系统案例',
+    'home.cta_secondary': '联系我',
     'home.note': '量两次，\n出一次',
     'home.dimension': '按比例绘制',
 
@@ -425,9 +425,9 @@ export const ui = {
     'home.systems_system': '系统',
     'home.systems_result': '带来的改变',
 
-    'home.steps_eyebrow': '图 03 · 一项工作如何进行',
+    'home.steps_eyebrow': '图 03 · Nyuchi 如何开展项目',
     'home.steps_note': '每一次，都是这四步',
-    'home.steps_heading': '一项工作如何进行',
+    'home.steps_heading': 'Nyuchi 如何开展项目',
     'home.steps_fig': '步骤',
 
     'home.quote_fig': '匠人寄语',
@@ -446,12 +446,12 @@ export const ui = {
     'home.bigger_all': '全部项目',
     'home.bigger_bundu': 'bundu.org',
 
-    'home.connect_fig': '图 05 — 委托',
-    'home.connect_stamp': '接受委托',
-    'home.connect_heading': '带上你的图纸',
+    'home.connect_fig': '图 05 — 联系方式',
+    'home.connect_heading': '与我合作',
     'home.connect_lede':
-      '如果你的团队在离线、户外或多语言的环境中工作，先从一次 30 分钟的免费通话开始。无论最后是否委托我们，你都会对整个系统看得更清楚。',
-    'home.connect_cta': '预约需求梳理通话',
+      '欢迎交流企业技术领导、系统架构或研究合作。如果你计划开发产品或平台，可以预约通话，与 Nyuchi Africa 一起梳理项目范围。',
+    'home.connect_enterprise': '发邮件洽谈合作',
+    'home.connect_cta': '与 Nyuchi 梳理项目需求',
 
     // --- contact card ---
     'card.fig': '图 00 — 制图人',
@@ -459,9 +459,9 @@ export const ui = {
     'card.download': '下载 .vcf',
 
     // --- experience ---
-    'exp.eyebrow': '图 02 · 在工作台前',
+    'exp.eyebrow': '技术架构师与创新负责人',
     'exp.title': '项目经验',
-    'exp.lede': '十余年深耕教育科技、系统架构与数字产品开发，足迹遍及非洲与亚洲。',
+    'exp.lede': '在新加坡美国学校，我负责过应用、基础设施、隐私与治理，以及技术创新。这些经历塑造了我的架构思路。学校引入新工具时，我会考虑它如何融入现有流程、教职员如何访问、数据如何处理，以及后续由谁维护。',
     'exp.note': '每一处接榫，皆有年月',
     'exp.roles_heading': '工作履历',
     'exp.credentials_eyebrow': '附表 B · 学历与认证',
@@ -490,7 +490,7 @@ export const ui = {
     'origins.why_eyebrow': '写这篇的缘由',
     'origins.why_heading': '我带来的视角',
     'origins.why_p1':
-      '我在一所国际学校从事技术工作。多数同事认识的我，是那个修东西、铺系统、近来又引入 AI 工具的人。这样描述这份工作并无不妥，但它并未完整描述我看待这份工作的视角。',
+      '在津巴布韦长大的经历让我留意系统对使用者有哪些假设。网络不稳定、多人共用一部手机，或界面缺少使用者熟悉的语言，都可能决定谁能用上这项服务。这些条件从一开始就影响架构设计。这就是系统思维在我工作中的含义。',
     'origins.why_p2_before':
       '我来自津巴布韦——很长一段时间里，我是团队中唯一一位来自非发达国家的公民。上世纪九十年代到本世纪初在那里长大，教会了我一件从未离身的事：',
     'origins.why_p2_em': '真正决定生存与成功的是本事，而不是分数或名校的招牌。',
@@ -622,12 +622,12 @@ export const ui = {
     'minerals.a11y_p3_after': '，悬停时每一段都会说出自己的名字，而本页就是它的文字替代。',
 
     // --- book ---
-    'book.eyebrow': '图 06 · 委托',
+    'book.eyebrow': '图 06 · 预约交流',
     'book.title': '预约通话',
     'book.description':
-      '与 Bryan Fawcett 预约通话：与 Nyuchi Africa 梳理一项构建，或聊聊教育科技、系统架构，以及为非洲社区而建的产品。',
+      '与 Bryan Fawcett 预约通话，交流企业架构、技术创新、研究合作，或探讨与 Nyuchi Africa 的项目。',
     'book.lede':
-      '把图纸带上，再粗糙也无妨。我们一起弄清它为谁而建、跑在什么上面、会在哪里出问题，再看 Nyuchi 是否是合适的建造团队。',
+      '欢迎聊聊你正在构建的系统、制定的战略，或希望共同探索的研究问题。如果你想和 Nyuchi 合作，带上初步构想，我们一起梳理服务对象与实际使用条件。',
     'book.note': '把图纸带上',
     'book.topics_eyebrow': '可以聊些什么',
     'book.topics_heading': '值得一谈的话题',
@@ -638,7 +638,7 @@ export const ui = {
     'book.error': '预约日历加载失败，请改发邮件至 bryan@nyuchi.com。',
 
     // --- adventures ---
-    'adv.title': 'Bryan’s Adventures',
+    'adv.title': 'Bryan 的游记',
     'adv.eyebrow': '图 03 · 野外手记',
     'adv.note': '写于路上',
     'adv.lede': '长途驾驶、不靠谱的地图，以及路的尽头那些地方。多在非洲南部，偶尔更远。',

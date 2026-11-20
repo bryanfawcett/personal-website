@@ -1209,6 +1209,8 @@ body:lang(zh) {
 
 .mzizi-header__role {
   display: none;
+  max-inline-size: 28ch;
+  text-wrap: balance;
   font-family: var(--mono);
   font-size: var(--label);
   font-weight: var(--label-weight);
@@ -1513,7 +1515,51 @@ body:lang(zh) {
 
 .hero__eyebrow {
   justify-content: center;
-  margin-block-end: var(--space-6-5);
+  margin-block-start: var(--space-5);
+}
+
+@media (max-width: 35rem) {
+  .hero {
+    padding-block: var(--space-5) var(--space-6);
+  }
+
+  .hero .stack {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 0.23em;
+    font-size: clamp(1.75rem, 7.5vw, 3rem);
+  }
+
+  .hero .hero__sub,
+  .hero .hero__actions {
+    margin-block-start: var(--space-4);
+  }
+
+  .hero .hero__actions {
+    gap: var(--space-2);
+  }
+
+  .hero .hero__actions .btn {
+    min-height: 48px;
+    padding-inline: var(--space-4);
+  }
+
+  .hero .hero__dimension {
+    display: none;
+  }
+
+  .hero__eyebrow {
+    display: block;
+    margin-block-start: var(--space-3);
+    letter-spacing: 0.09em;
+    text-wrap: balance;
+  }
+
+  .hero__eyebrow::before,
+  .hero__eyebrow::after {
+    display: none;
+  }
 }
 
 .stack {
@@ -1574,6 +1620,16 @@ body:lang(zh) {
   font-style: italic;
   line-height: 1.5;
   color: var(--ink-soft);
+}
+
+.home-intro p + p {
+  margin-block-start: var(--space-4);
+}
+
+.home-intro {
+  max-width: var(--measure);
+  margin-inline: auto;
+  text-align: center;
 }
 
 .hero__dimension {
@@ -2053,9 +2109,13 @@ figcaption {
 }
 
 @media (max-width: 51rem) {
+  .board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .col-6,
   .col-4 {
-    grid-column: span 12;
+    grid-column: 1;
   }
 }
 

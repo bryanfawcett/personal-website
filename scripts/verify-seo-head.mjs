@@ -137,7 +137,7 @@ function imageTags(image, title) {
     if (u && (u.protocol === 'https:' || u.protocol === 'http:')) abs = u.href;
   } catch {}
   const m = (k, v) => `<meta property="${k}" content="${esc(v)}" />`;
-  if (!abs) return [m('og:image', 'https://bryanfawcett.com/og-bryan-fawcett.jpg'), m('og:image:width', 1200), m('og:image:height', 630), m('og:image:alt', 'Bryan Fawcett — Digital Craftsman')].join('');
+  if (!abs) return [m('og:image', 'https://bryanfawcett.com/og-bryan-fawcett.jpg'), m('og:image:width', 1200), m('og:image:height', 630), m('og:image:alt', 'Bryan Fawcett — Technology Architect & Systems Thinker')].join('');
   return [m('og:image', abs), ...(image.width && image.height ? [m('og:image:width', image.width), m('og:image:height', image.height)] : []), m('og:image:alt', image.alt || title)].join('');
 }
 

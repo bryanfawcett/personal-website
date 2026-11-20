@@ -39,12 +39,12 @@ const TOPICS: readonly Bilingual<BookingTopic, 'title' | 'detail'>[] = [
     },
   },
   {
-    title: 'EdTech & digital transformation',
+    title: 'Enterprise technology & innovation',
     detail:
       'Platform selection, rollout, governance, and the change management that decides whether any of it sticks.',
     mineral: 'cobalt',
     zh: {
-      title: '教育科技与数字化转型',
+      title: '企业技术与创新',
       detail: '平台选型、落地推行、治理，以及真正决定成败的变革管理。',
     },
   },
@@ -59,13 +59,13 @@ const TOPICS: readonly Bilingual<BookingTopic, 'title' | 'detail'>[] = [
     },
   },
   {
-    title: 'Building for African communities',
+    title: 'Research & partnerships',
     detail:
-      'What the Nyuchi ecosystem has taught me about designing for constrained connectivity and real budgets.',
+      'Research, standards and partnerships for technology that works with limited connectivity and real budgets.',
     mineral: 'terracotta',
     zh: {
-      title: '为非洲社区而建',
-      detail: 'Nyuchi 生态教会我的事：如何为受限的网络条件和真实的预算做设计。',
+      title: '研究与合作',
+      detail: '围绕研究、标准和合作，共同开发适应网络与预算限制的技术。',
     },
   },
 ];

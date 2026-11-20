@@ -23,8 +23,8 @@ impl Hero<'_> {
         let comma = if self.lang == Lang::Zh { "，" } else { ", " };
         html! {
             header class="hero" {
-                p class="eyebrow hero__eyebrow" { (self.eyebrow) }
                 h1 class="stack" { span class="stack__solid" { (self.solid) } span class="drafted" { (self.drafted) } }
+                p class="eyebrow hero__eyebrow" { (self.eyebrow) }
                 @if self.show_byline {
                     p class="hero__byline" {
                         @for (i, role) in site.roles(self.lang).iter().enumerate() {

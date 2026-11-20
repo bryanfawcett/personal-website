@@ -2,10 +2,10 @@
   "_generated": "by scripts/export-site-data.mjs from src/data and src/brand. Do not edit.",
   "profile": {
     "name": "Bryan Fawcett",
-    "title": "Digital Craftsman",
+    "title": "Technology Architect & Systems Thinker",
     "email": "bryan@nyuchi.com",
     "location": "Singapore",
-    "tagline": "I craft digital ecosystems that unite and empower communities.",
+    "tagline": "Founder · Platform Builder · Innovation Strategist",
     "roles": [
       {
         "title": "Founder & CEO",
@@ -44,7 +44,7 @@
     ]
   },
   "profile_zh": {
-    "title": "数字工匠",
+    "title": "技术架构师与系统思考者",
     "roles": [
       {
         "title": "创始人兼首席执行官",

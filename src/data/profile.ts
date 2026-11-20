@@ -80,14 +80,14 @@ const SOCIALS: readonly Bilingual<SocialLink, 'name'>[] = [
 
 export const PROFILE = {
   name: 'Bryan Fawcett',
-  title: 'Digital Craftsman',
+  title: 'Technology Architect & Systems Thinker',
   role: 'Associate Technology & Innovation Coordinator',
   employer: 'Singapore American School',
   location: 'Singapore',
   email: 'bryan@nyuchi.com',
-  tagline: 'I craft digital ecosystems that unite and empower communities.',
+  tagline: 'Founder · Platform Builder · Innovation Strategist',
   summary:
-    'A systems thinker who designs for the whole: people, data, tools and the constraints they live under. Founder & CEO of Nyuchi Africa and founder of The Bundu Foundation.',
+    'Bryan Fawcett architects interconnected technology ecosystems that empower communities, strengthen organisations and create sustainable opportunities for innovation.',
   /** The organisations he founded, for the Person's `founder` in the JSON-LD. */
   founderOf: [
     { name: 'Nyuchi Africa', url: 'https://nyuchi.com' },
@@ -133,12 +133,12 @@ export function socialsInLang(lang: Lang): SocialLink[] {
  * name is not a string to translate — so only the descriptive lines move.
  */
 const PROFILE_ZH = {
-  title: '数字工匠',
+  title: '技术架构师与系统思考者',
   role: '技术与创新协调员（副职）',
   location: '新加坡',
-  tagline: '我打造数字生态系统，让社区彼此联结、各得其力。',
+  tagline: '创始人 · 平台建设者 · 创新战略家',
   summary:
-    '系统思考者，为整体而设计：人、数据、工具，以及它们所处的约束。Nyuchi Africa 创始人兼首席执行官，The Bundu Foundation 创始人。',
+    'Bryan Fawcett 构建相互联结的技术生态系统，助力社区发展，增强组织能力，并为创新创造可持续的机会。',
 } as const;
 
 export interface LocalizedProfile {

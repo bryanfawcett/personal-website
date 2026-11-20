@@ -30,17 +30,17 @@ const SECTIONS: readonly Bilingual<Section, 'eyebrow' | 'heading' | 'paragraphs'
   {
     id: 'shape',
     eyebrow: 'The shape of it',
-    heading: 'One visitor, one action',
+    heading: 'What the site makes visible',
     paragraphs: [
-      'A content site with one owner and one job: an organisation decides whether to hire Nyuchi, and books a call. Everything else is in service of that, and of showing the Mzizi standard working in public.',
+      'This site shows how I approach systems architecture and innovation, from enterprise delivery to research, standards and products. It gives enterprise collaborators, research partners and prospective Nyuchi clients a way to explore the work and get in touch. The site itself puts the Mzizi standard into practice.',
       'It is Astro with no client framework. Almost every route is prerendered and served as static files from Cloudflare. The blog is the exception: it reads EmDash per request, so publishing a post is live without a rebuild. There are two languages, English at the root and Chinese under /zh, and each page is written once and wrapped twice.',
     ],
     items: [],
     zh: {
       eyebrow: '整体结构',
-      heading: '一位访客，一个行动',
+      heading: '这个网站展示什么',
       paragraphs: [
-        '这是一个只有一位作者、只有一项任务的内容网站：让一个机构判断是否聘用 Nyuchi，并预约一次通话。其余一切都服务于此，也服务于把 Mzizi 标准公开地用起来。',
+        '这个网站展示我如何开展系统架构与技术创新工作，涵盖企业系统交付、研究、标准和产品。企业团队、研究伙伴和有意与 Nyuchi 合作的客户可以在这里了解这些工作并取得联系。网站本身也在实践 Mzizi 标准。',
         '它是不带客户端框架的 Astro。几乎所有页面都在构建时预渲染，并由 Cloudflare 作为静态文件提供。博客是例外：它在每次请求时读取 EmDash，所以发布文章无需重新构建即可上线。网站有两种语言，英文在根路径，中文在 /zh 下，每个页面只写一次、套用两次。',
       ],
     },

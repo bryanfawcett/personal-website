@@ -7,10 +7,8 @@
  * markup into `pages/zh/` would mean every future change had to be made twice
  * and would drift the first time someone forgot.
  *
- * One visitor, one action: an organisation deciding whether to hire Nyuchi,
- * and a scoping call. Every section either shows them who the work is for,
- * proves it with a system that exists, or says how a job runs. The full
- * ecosystem grid lives on /experience.
+ * The systems show the work behind the positioning. Visitors can get in
+ * touch about enterprise collaboration or scope a project with Nyuchi.
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from 'rust:hero';
@@ -36,7 +34,7 @@ const book = localizePath('/book', lang);
 ---
 
 <BaseLayout
-  title={`${PROFILE.name} — ${profile.title}`}
+  title={`${PROFILE.name} | ${profile.title}`}
   description={profile.summary}
   path="/"
   lang={lang}
@@ -44,18 +42,22 @@ const book = localizePath('/book', lang);
   ogType="profile"
 >
   <Hero
-    eyebrow={t('home.eyebrow')}
+    eyebrow={profile.title}
     solid={t('home.solid')}
     drafted={t('home.drafted')}
-    sub={t('home.sub')}
+    sub={profile.tagline}
     note={t('home.note')}
     dimension={t('home.dimension')}
     lang={lang}
-    showByline
   >
-    <a class="btn" href={book}>{t('home.cta_primary')}</a>
-    <a class="btn is-ghost" href="#systems">{t('home.cta_secondary')}</a>
+    <a class="btn" href="#systems">{t('home.cta_primary')}</a>
+    <a class="btn is-ghost" href="#connect">{t('home.cta_secondary')}</a>
   </Hero>
+
+  <div class="home-intro">
+    <p>{t('home.intro')}</p>
+    <p>{t('home.about')}</p>
+  </div>
 
   <!-- Workshop views -->
   <div class="section reveal">
@@ -177,9 +179,12 @@ const book = localizePath('/book', lang);
   <!-- Connect -->
   <section class="section reveal" id="connect" aria-labelledby="connect-heading">
     <Panel fig={t('home.connect_fig')} class="connect">
-      <span class="stamp">{t('home.connect_stamp')}</span>
       <h2 id="connect-heading">{t('home.connect_heading')}</h2>
       <p class="connect__lede">{t('home.connect_lede')}</p>
+      <div class="hero__actions">
+        <a class="btn" href={`mailto:${PROFILE.email}`}>{t('home.connect_enterprise')}</a>
+        <a class="btn is-ghost" href={book}>{t('home.connect_cta')}</a>
+      </div>
       <ContactCard class="connect__card" lang={lang} />
 
       <ul class="socials">
@@ -196,7 +201,6 @@ const book = localizePath('/book', lang);
         }
       </ul>
 
-      <a class="btn" href={book}>{t('home.connect_cta')}</a>
     </Panel>
   </section>
 </BaseLayout>
