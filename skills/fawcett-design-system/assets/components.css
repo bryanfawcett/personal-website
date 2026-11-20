@@ -1359,7 +1359,8 @@ body:lang(zh) {
  * The phone row. Hidden on desktop; below 49rem it holds the navigation,
  * scrolled sideways rather than folded into a menu. The links are pills so a
  * thumb has a 44px target, and the row's own scrollbar is hidden — the link
- * cut off at the edge is what says there is more.
+ * cut off at the edge is what says there is more. The language switcher
+ * stays visible beside the scrolling links.
  */
 .mzizi-header__row {
   display: none;
@@ -1404,7 +1405,7 @@ body:lang(zh) {
 
 .mzizi-header__row-lang {
   flex-shrink: 0;
-  margin-inline-start: var(--space-2);
+  padding-inline: var(--space-2);
 }
 
 .mzizi-header__link:lang(zh),
@@ -1442,27 +1443,26 @@ body:lang(zh) {
   }
 
   .mzizi-header__row {
-    display: block;
+    display: flex;
+    align-items: center;
   }
 
-  /*
-   * The row scrolls, not the ul inside it: the ul keeps the shell's width
-   * and margin so the first link lines up with the brand above it.
-   */
-  .mzizi-header__row {
+  .mzizi-header__row ul {
+    flex: 1;
+    min-width: 0;
+    margin-inline: 0;
+    padding-inline: var(--space-4) var(--space-2);
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
   }
 
-  .mzizi-header__row::-webkit-scrollbar {
+  .mzizi-header__row ul::-webkit-scrollbar {
     display: none;
   }
 
-  .mzizi-header__row ul {
-    width: max-content;
-    min-width: min(67.5rem, 100% - 2rem);
-    margin-inline: var(--space-4);
+  .mzizi-header__row-lang .lang {
+    padding-inline: var(--space-3);
   }
 }
 

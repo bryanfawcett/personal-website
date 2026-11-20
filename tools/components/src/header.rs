@@ -54,8 +54,8 @@ pub fn header(site: &Site, lang: Lang, path: &str, switch_href: Option<&str>) ->
                     @for item in &links {
                         li { a class=(link_class("mzizi-header__chip", &item.href)) href=(localize_path(&item.href, lang)) aria-current=[cur(&item.href).then_some("page")] { (t(&item.label_key)) } }
                     }
-                    li class="mzizi-header__row-lang" { (language_switcher(site, lang, path, switch_href)) }
                 }
+                div class="mzizi-header__row-lang" { (language_switcher(site, lang, path, switch_href)) }
             }
         }
     }
