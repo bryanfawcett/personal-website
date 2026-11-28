@@ -28,6 +28,12 @@ export default defineConfig({
 			// Literal on purpose: importing src/data/site.ts here makes the dev server refuse that file (403).
 			EMDASH_SITE_URL: bindings.text('https://bryanfawcett.com'),
 		},
-		observability: { enabled: true },
+		observability: {
+			enabled: true,
+			traces: { enabled: true },
+			issues: { enabled: true },
+		},
+		// Per-host/path HTTP status counters (nyuchi/cloudflare-edge-tail).
+		tailConsumers: [{ worker: 'edge-tail' }],
 	},
 });
