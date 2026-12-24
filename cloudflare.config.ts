@@ -30,6 +30,8 @@ export default defineConfig({
 		},
 		observability: {
 			enabled: true,
+			// Addresses can carry private details, so records keep none of their query.
+			redactQueryString: true,
 			traces: { enabled: true },
 			issues: { enabled: true },
 		},
